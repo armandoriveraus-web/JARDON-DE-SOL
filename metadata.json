@@ -1,0 +1,6 @@
+{
+  "name": "Jardín de Sol",
+  "description": "Juego interactivo educativo en español para niños de 3 años: animales, colores, formas, música y números.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
